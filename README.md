@@ -22,6 +22,6 @@ pytest --cov=src --cov-report=html
 
 Текущее покрытие: **100% (строки и ветви), 25 тестов**
 
-![Coverage report](docs/coverage.png)
+![Coverage report](docs/coverage.jpg)
 
 Непокрытых участков нет — все ветви `inventory.py` проверены тестами.
