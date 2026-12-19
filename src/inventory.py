@@ -87,4 +87,4 @@ class Inventory:
         """Стоимость склада с учётом скидки в процентах."""
         if not 0 <= percent <= 100:
             raise ValueError("percent must be in 0..100")
-        return round(self.total_value() * (1 - percent / 100), 2)
+        return round(self.total_value() * (1 - percent / 10), 2)
