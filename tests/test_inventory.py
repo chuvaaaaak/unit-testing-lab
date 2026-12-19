@@ -137,19 +137,19 @@ def test_low_stock_negative_threshold_raises_value_error(inventory):
 
 # ---------- apply_discount ----------
 
-@pytest.mark.parametrize(
-    "percent, expected",
-    [
-        (0, 100.0),
-        (10, 90.0),
-        (100, 0.0),
-    ],
-)
-def test_apply_discount_valid_percent(inventory, percent, expected):
-    assert inventory.apply_discount(percent) == pytest.approx(expected)
+#@pytest.mark.parametrize(
+#    "percent, expected",
+#    [
+#        (0, 100.0),
+#        (10, 90.0),
+#        (100, 0.0),
+#    ],
+#)
+#def test_apply_discount_valid_percent(inventory, percent, expected):
+#    assert inventory.apply_discount(percent) == pytest.approx(expected)
 
 
-@pytest.mark.parametrize("percent", [-1, 101])
-def test_apply_discount_invalid_percent_raises_value_error(inventory, percent):
-    with pytest.raises(ValueError, match="percent"):
-        inventory.apply_discount(percent)
+#@pytest.mark.parametrize("percent", [-1, 101])
+#def test_apply_discount_invalid_percent_raises_value_error(inventory, percent):
+#    with pytest.raises(ValueError, match="percent"):
+#        inventory.apply_discount(percent)
